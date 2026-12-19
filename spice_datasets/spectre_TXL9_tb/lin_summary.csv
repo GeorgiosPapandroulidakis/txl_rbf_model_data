@@ -1,0 +1,3 @@
+slope_mV,intercept_mV,r2,inl_mV,k_flip,monotonic_decisions,sa_vs_ml_errors,out_late,ml_start_max_mV,E_k1_pJ,E_k16_pJ,E_k32_pJ,E_te_per_cell_pJ,E_fixed_pJ,E_mean_pJ,te_min_eval_V,protocol,variant,corner,temp,th,en_low,period_ns,wall_s
+50.261714,8.6958103,0.9999362,14.855924,13,True,1,0,266.00844,3.1674864,6.7692631,11.72578,0.31606055,1.8586948,6.9274095,3.1,T2,rram,tt,27,0.6,1.8989844,24,20.313178
+50.053737,17.971689,0.99980559,17.671946,12,True,0,0,189.68215,76.563242,53.88919,106.03498,3.2683668,10.641584,57.734263,3.1,T0,rram,tt,27,0.6,2.1,255,43.594311

@@ -1,0 +1,2 @@
+n_queries,id_correct,min_margin_mV,mean_margin_mV,corr_ml_match,E_row_mean_pJ,E_te_mean_pJ,E_sa_mean_pJ,E_shared_mean_pJ,out_late,protocol,variant,corner,temp,th,en_low,period_ns,wall_s
+38,19,46.713977,109.1919,0.35395581,9.3607773,7.6600472,1.4295783,0.27156412,0,T2,rram,tt,27,1.1,1.8989844,24,109.05126

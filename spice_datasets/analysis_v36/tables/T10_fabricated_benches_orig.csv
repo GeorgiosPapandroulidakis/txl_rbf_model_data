@@ -1,0 +1,4 @@
+bench,file,corner,stop_s,n_supplies,n_nodes,energy_total_pJ,avg_power_uW,wall_s,valid
+row_c7777,TXL9v2_row_analysis_linear_charge_v2_c7777.scs,tt,8.2e-06,4,54,18258.462,2226.6417,522.12354,True
+macro4x,TXL9v2_4x_rows_analysis_v2.scs,tt,4.3e-06,12,45,-1966500000.0,-457325590.0,214.35264,False
+sipo,SIPO_TXL9v2_standalone_v1.scs,tt,1.2e-05,2,11,30962.191,2580.1826,3890.2979,True
